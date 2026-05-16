@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Epicure Table</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <a class="brand" href="#">Epicure Table</a>
+      <ul class="nav-links">
+        <li><a href="#story">About</a></li>
+        <li><a href="#menuSection">Menu</a></li>
+        <li><a href="#reservationSection">Reserve</a></li>
+        <li><a href="#reviewsSection">Reviews</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <span class="eyebrow">Seasonal cuisine • Private dining • Wine pairings</span>
+      <h1>Elevated dining for everyday celebrations.</h1>
+      <p>Enjoy thoughtful tasting dishes, craft cocktails, and a warm, inviting atmosphere in the heart of the city.</p>
+      <div class="hero-actions">
+        <button id="reservationButton">Reserve a Table</button>
+        <button id="orderButton" class="secondary">Explore Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" id="story">
+      <div class="intro-copy">
+        <h2>Our story</h2>
+        <p>Epicure Table began with a passion for locally sourced ingredients and the belief that every meal should feel memorable. Our team combines modern plating with comforting flavors to create dishes that delight both guests and food lovers.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span>12+</span>
+          <p>years of culinary excellence</p>
+        </div>
+        <div class="stat-card">
+          <span>6</span>
+          <p>chef-crafted seasonal menus</p>
+        </div>
+        <div class="stat-card">
+          <span>4.9</span>
+          <p>guest rating on dining platforms</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="specials">
+      <div class="section-heading">
+        <h2>Chef's Signature Menu</h2>
+        <p>Handpicked favorites designed to showcase premium ingredients and bold flavor pairings.</p>
+      </div>
+      <div class="special-grid" id="specialsGrid"></div>
+    </section>
+
+    <section class="menu" id="menuSection">
+      <div class="section-heading">
+        <h2>Menu</h2>
+        <p>Browse our current selection of starters, mains, desserts, and beverages.</p>
+      </div>
+      <div class="category-tabs" id="categoryTabs"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="reservation" id="reservationSection">
+      <div class="reservation-card">
+        <div>
+          <span class="eyebrow">Reserve</span>
+          <h2>Book your evening</h2>
+          <p>Secure the best table for dinner, special occasions, or a private tasting experience.</p>
+        </div>
+        <form id="reservationForm">
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Jane Doe" required />
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            Guests
+            <select name="guests">
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6 Guests</option>
+            </select>
+          </label>
+          <label>
+            Phone or email
+            <input type="text" name="contact" placeholder="(123) 456-7890" required />
+          </label>
+          <button type="submit">Request Reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviewsSection">
+      <div class="section-heading">
+        <h2>Guest reviews</h2>
+        <p>What diners are saying about their experience at Epicure Table.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <p>"The tasting menu was incredible — every bite felt curated and refined. Service was attentive without being overbearing."</p>
+          <strong>— Maya R.</strong>
+        </article>
+        <article class="review-card">
+          <p>"We loved the wine pairings and the cozy ambiance. The dessert course was a standout — rich, balanced, and unforgettable."</p>
+          <strong>— Aaron V.</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div>
+        <strong>Epicure Table</strong>
+        <p>Open Tues–Sun, 5pm–11pm</p>
+      </div>
+      <div>
+        <p>123 Market Lane, City Center</p>
+        <p>contact@epicuretable.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
